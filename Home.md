@@ -1,0 +1,1 @@
+17/4/2016/9:34pm(Indian standard time) the Java code for basic notepad program using swing editor was uploaded into github along with a zip folder containing icon images the zip folder must be extracted before compiling the code
